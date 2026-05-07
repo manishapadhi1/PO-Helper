@@ -1,0 +1,20 @@
+{
+  "name": "po-helper-cdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "synth": "cdk synth"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "latest",
+    "constructs": "latest"
+  },
+  "devDependencies": {
+    "aws-cdk": "latest",
+    "typescript": "latest",
+    "ts-node": "latest",
+    "@types/node": "latest"
+  }
+}

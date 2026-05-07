@@ -1,0 +1,7 @@
+flowchart TB
+  User --> CloudFront --> S3
+  User --> APIGW[API Gateway]
+  APIGW --> Lambda[Spring Boot Lambda]
+  Lambda --> DynamoDB
+  Lambda --> SecretsManager
+  Lambda --> EventBridge
