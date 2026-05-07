@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: po-helper-api
+  datasource:
+    url: jdbc:sqlite:${PO_HELPER_DB:po-helper.sqlite}
+    driver-class-name: org.sqlite.JDBC
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+server:
+  port: ${PORT:8080}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
