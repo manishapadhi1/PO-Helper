@@ -1,10 +1,11 @@
 import '@testing-library/jest-dom/vitest';
-import { render, screen } from '@testing-library/react';
+import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it } from 'vitest';
 import App from './App.jsx';
 
 describe('PO Helper UI', () => {
+  afterEach(() => cleanup());
   it('renders wireframe tabs and expands insights', async () => {
     render(<App />);
     expect(await screen.findByText('PO Helper')).toBeInTheDocument();
