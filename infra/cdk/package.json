@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "synth": "cdk synth"
+    "synth": "npm run build && cdk synth"
   },
   "dependencies": {
     "aws-cdk-lib": "latest",

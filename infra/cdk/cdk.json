@@ -1,3 +1,3 @@
 {
-  "app": "npx ts-node --esm bin/po-helper.ts"
+  "app": "node dist/bin/po-helper.js"
 }
